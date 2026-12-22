@@ -1,0 +1,38 @@
+#content {
+  --card-size: 128px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.card {
+  width: var(--card-size);
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,.12);
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+
+.card .cover,
+.card .cover-placeholder {
+  width: var(--card-size);
+  height: var(--card-size);
+  object-fit: cover;
+  display: block;
+  background: #ddd;
+}
+
+.card .info { padding: 0.5rem 0.6rem; }
+.card .title { font-size: 0.85rem; margin: 0 0 0.25rem; }
+.card .date { font-size: 0.7rem; color: #888; }
+
+.collection-menu { margin-bottom: 1rem; }
+
+
+@media (max-width: 600px) {
+  #content {
+    --card-size: 64px;
+  }
+}

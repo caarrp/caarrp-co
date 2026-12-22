@@ -166,5 +166,16 @@ function closeReader() {
 }
 
 
+const slider = document.getElementById('cardSize');
+if (slider) {
+  const apply = () => {
+    document.getElementById('content')
+      .style.setProperty('--card-size', slider.value + 'px');
+  };
+  slider.addEventListener('input', apply);
+  apply();
+}
+
+
 
 loadContent();
